@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جيم تك | أكبر متجر لأدوات الكمبيوتر والجيمنج في مصر</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- ملف التنسيق -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- شريط الإعلان العلوي -->
+    <div class="top-bar">
+        <span><i class="fas fa-truck"></i> توصيل مجاني للطلبات فوق 2000 جنيه | الدفع عند الاستلام متاح</span>
+    </div>
+
+    <!-- الهيدر الرئيسي -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fas fa-gamepad"></i>
+                    <h1>جيم<span>تِك</span></h1>
+                </a>
+            </div>
+            
+            <div class="search-bar">
+                <input type="text" placeholder="ابحث عن شاشة، كرت شاشة، كرسي...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+
+            <div class="user-actions">
+                <a href="login.html"><i class="far fa-user"></i> حسابي</a>
+                <a href="wishlist.html" class="wishlist-icon">
+                    <i class="far fa-heart"></i> <span class="wishlist-count">0</span>
+                </a>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i> <span class="cart-count">0</span>
+                </a>
+            </div>
+            <button class="mobile-menu-toggle"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- قائمة التنقل -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="index.html" class="active">الرئيسية</a></li>
+                <li class="dropdown">
+                    <a href="products.html">الفئات <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="products.html?category=شاشات">شاشات جيمنج</a></li>
+                        <li><a href="products.html?category=كروت%20الشاشة">كروت الشاشة</a></li>
+                        <li><a href="products.html?category=سماعات">سماعات احترافية</a></li>
+                        <li><a href="products.html?category=هاردات">هاردات SSD</a></li>
+                        <li><a href="products.html?category=كراسي">كراسي جيمنج</a></li>
+                        <li><a href="products.html?category=إكسسوارات">إكسسوارات السيت أب</a></li>
+                    </ul>
+                </li>
+                <li><a href="products.html">عروض اليوم</a></li>
+                <li><a href="products.html?sort=popular">الأكثر مبيعاً</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- قسم الهيرو -->
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h2>طور تجربتك إلى <span>المستوى التالي</span></h2>
+                    <p>شاشات، كروت شاشة، سماعات، كراسي وكل ما تحتاجه لبناء أقوى سيت أب جيمنج في مصر.</p>
+                    <a href="products.html" class="btn-primary">تسوق الآن <i class="fas fa-arrow-left"></i></a>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.pexels.com/photos/3165335/pexels-photo-3165335.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Gaming Setup">
+                </div>
+            </div>
+        </section>
+
+        <!-- المزايا -->
+        <section class="features">
+            <div class="container features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-shipping-fast"></i>
+                    <div>
+                        <h3>شحن سريع وآمن</h3>
+                        <p>نتعامل مع Bosta و Mylerz لتوصيل مضمون</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-money-bill-wave"></i>
+                    <div>
+                        <h3>الدفع عند الاستلام</h3>
+                        <p>ادفع بالفيزا، فوري، أو عند باب المنزل</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-headset"></i>
+                    <div>
+                        <h3>دعم فني 24/7</h3>
+                        <p>فريق متخصص لمساعدتك في اختيار القطع</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- تسوق حسب الفئة -->
+        <section class="categories">
+            <div class="container">
+                <h2 class="section-title">تسوق حسب الفئة</h2>
+                <div class="categories-grid">
+                    <a href="products.html?category=شاشات" class="category-card">
+                        <img src="https://images.pexels.com/photos/1029757/pexels-photo-1029757.jpeg?auto=compress&cs=tinysrgb&w=600" alt="شاشات">
+                        <span>شاشات</span>
+                    </a>
+                    <a href="products.html?category=كروت%20الشاشة" class="category-card">
+                        <img src="https://images.pexels.com/photos/2588757/pexels-photo-2588757.jpeg?auto=compress&cs=tinysrgb&w=600" alt="كروت الشاشة">
+                        <span>كروت الشاشة</span>
+                    </a>
+                    <a href="products.html?category=سماعات" class="category-card">
+                        <img src="https://images.pexels.com/photos/1649771/pexels-photo-1649771.jpeg?auto=compress&cs=tinysrgb&w=600" alt="سماعات">
+                        <span>سماعات</span>
+                    </a>
+                    <a href="products.html?category=كراسي" class="category-card">
+                        <img src="https://images.pexels.com/photos/2117937/pexels-photo-2117937.jpeg?auto=compress&cs=tinysrgb&w=600" alt="كراسي">
+                        <span>كراسي جيمنج</span>
+                    </a>
+                    <a href="products.html?category=هاردات" class="category-card">
+                        <img src="https://images.pexels.com/photos/2582937/pexels-photo-2582937.jpeg?auto=compress&cs=tinysrgb&w=600" alt="هاردات">
+                        <span>هاردات SSD</span>
+                    </a>
+                    <a href="products.html?category=إكسسوارات" class="category-card">
+                        <img src="https://images.pexels.com/photos/4219863/pexels-photo-4219863.jpeg?auto=compress&cs=tinysrgb&w=600" alt="إكسسوارات">
+                        <span>إكسسوارات</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- أحدث المنتجات (سيتم توليدها من JavaScript) -->
+        <section class="featured-products">
+            <div class="container">
+                <h2 class="section-title">🔥 أحدث المنتجات</h2>
+                <div id="products-container" class="products-grid">
+                    <!-- المحتوى من script.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- الشركاء والدفع -->
+        <section class="partners">
+            <div class="container">
+                <div class="payment-methods">
+                    <h3>طرق الدفع الآمنة</h3>
+                    <div class="payment-icons">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <span>فوري</span>
+                        <span>أمان</span>
+                        <i class="fas fa-truck"></i>
+                    </div>
+                </div>
+                <div class="shipping-partners">
+                    <h3>شركات الشحن المتعاقد معها</h3>
+                    <div class="shipping-icons">
+                        <span>Bosta</span>
+                        <span>Mylerz</span>
+                        <span>Aramex</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <h4>عن جيم تك</h4>
+                <p>متجر متخصص في توفير أحدث أجهزة الكمبيوتر وأدوات الجيمنج بأسعار تنافسية مع ضمان الوكيل.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="#">سياسة الاسترجاع</a></li>
+                    <li><a href="#">الشحن والتوصيل</a></li>
+                    <li><a href="#">الأسئلة الشائعة</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>تواصل معنا</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> 01234567890</li>
+                    <li><i class="fas fa-envelope"></i> support@gametek.eg</li>
+                    <li><i class="fas fa-map-marker-alt"></i> مول البستان، القاهرة</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 جميع الحقوق محفوظة - جيم تك. صُمم بـ ❤️ للجيمرز المصريين</p>
+        </div>
+    </footer>
+
+    <!-- حاوية الإشعارات (Toast) -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- ملف الجافاسكريبت -->
+    <script src="script.js"></script>
+</body>
+</html>

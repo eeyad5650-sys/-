@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل المنتج | جيم تك</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- شريط الإعلان العلوي -->
+    <div class="top-bar">
+        <span><i class="fas fa-truck"></i> توصيل مجاني للطلبات فوق 2000 جنيه | الدفع عند الاستلام متاح</span>
+    </div>
+
+    <!-- الهيدر الرئيسي -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html"><i class="fas fa-gamepad"></i><h1>جيم<span>تِك</span></h1></a>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="ابحث عن شاشة، كرت شاشة، كرسي...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="user-actions">
+                <a href="login.html"><i class="far fa-user"></i> حسابي</a>
+                <a href="cart.html" class="cart-icon"><i class="fas fa-shopping-cart"></i> <span class="cart-count">0</span></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- قائمة التنقل -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="#">عروض اليوم</a></li>
+                <li><a href="#">الأكثر مبيعاً</a></li>
+                <li><a href="#">تواصل معنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <!-- Breadcrumb -->
+            <div class="breadcrumb">
+                <a href="index.html">الرئيسية</a> <span>/</span>
+                <a href="#">كروت الشاشة</a> <span>/</span>
+                <span id="product-name-breadcrumb">ASUS ROG Strix RTX 4090</span>
+            </div>
+
+            <!-- تفاصيل المنتج (سيتم ملؤها بـ JavaScript) -->
+            <div id="product-detail-container" class="product-detail-container">
+                <!-- المحتوى يتولد ديناميكياً -->
+            </div>
+
+            <!-- منتجات ذات صلة -->
+            <section class="related-products">
+                <h2 class="section-title">منتجات قد تعجبك أيضاً</h2>
+                <div id="related-products-container" class="products-grid"></div>
+            </section>
+        </div>
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <h4>عن جيم تك</h4>
+                <p>متجر متخصص في توفير أحدث أجهزة الكمبيوتر وأدوات الجيمنج بأسعار تنافسية مع ضمان الوكيل.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="#">سياسة الاسترجاع</a></li>
+                    <li><a href="#">الشحن والتوصيل</a></li>
+                    <li><a href="#">الأسئلة الشائعة</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>تواصل معنا</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> 01234567890</li>
+                    <li><i class="fas fa-envelope"></i> support@gametek.eg</li>
+                    <li><i class="fas fa-map-marker-alt"></i> مول البستان، القاهرة</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 جميع الحقوق محفوظة - جيم تك. صُمم بـ ❤️ للجيمرز المصريين</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جميع المنتجات | جيم تك</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <span><i class="fas fa-truck"></i> توصيل مجاني للطلبات فوق 2000 جنيه | الدفع عند الاستلام متاح</span>
+    </div>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html"><i class="fas fa-gamepad"></i><h1>جيم<span>تِك</span></h1></a>
+            </div>
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="ابحث عن منتج...">
+                <button id="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="user-actions">
+                <a href="login.html"><i class="far fa-user"></i> حسابي</a>
+                <a href="cart.html" class="cart-icon"><i class="fas fa-shopping-cart"></i> <span class="cart-count">0</span></a>
+            </div>
+            <!-- زر القائمة للهاتف -->
+            <button class="mobile-menu-toggle"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="products.html">كل المنتجات</a></li>
+                <li><a href="#">عروض اليوم</a></li>
+                <li><a href="#">الأكثر مبيعاً</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">الرئيسية</a> <span>/</span> <span>جميع المنتجات</span>
+            </div>
+
+            <h1 class="page-title">جميع المنتجات</h1>
+
+            <div class="products-layout">
+                <!-- الفلاتر الجانبية -->
+                <aside class="filters-sidebar">
+                    <h3>تصفية حسب الفئة</h3>
+                    <ul id="category-filters">
+                        <li><a href="#" data-category="all" class="filter-link active">الكل</a></li>
+                        <li><a href="#" data-category="كروت الشاشة" class="filter-link">كروت الشاشة</a></li>
+                        <li><a href="#" data-category="شاشات" class="filter-link">شاشات</a></li>
+                        <li><a href="#" data-category="سماعات" class="filter-link">سماعات</a></li>
+                        <li><a href="#" data-category="كراسي" class="filter-link">كراسي جيمنج</a></li>
+                        <li><a href="#" data-category="هاردات" class="filter-link">هاردات SSD</a></li>
+                        <li><a href="#" data-category="إكسسوارات" class="filter-link">إكسسوارات</a></li>
+                    </ul>
+                </aside>
+
+                <!-- شبكة المنتجات -->
+                <div class="products-main">
+                    <div class="products-header">
+                        <p>عرض <span id="product-count">0</span> منتج</p>
+                        <select id="sort-select">
+                            <option value="default">ترتيب افتراضي</option>
+                            <option value="price-asc">السعر: من الأقل للأعلى</option>
+                            <option value="price-desc">السعر: من الأعلى للأقل</option>
+                        </select>
+                    </div>
+                    <div id="all-products-container" class="products-grid">
+                        <!-- سيتم توليد المنتجات ديناميكياً -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <h4>عن جيم تك</h4>
+                <p>متجر متخصص في توفير أحدث أجهزة الكمبيوتر وأدوات الجيمنج بأسعار تنافسية مع ضمان الوكيل.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="#">سياسة الاسترجاع</a></li>
+                    <li><a href="#">الشحن والتوصيل</a></li>
+                    <li><a href="#">الأسئلة الشائعة</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>تواصل معنا</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> 01234567890</li>
+                    <li><i class="fas fa-envelope"></i> support@gametek.eg</li>
+                    <li><i class="fas fa-map-marker-alt"></i> مول البستان، القاهرة</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 جميع الحقوق محفوظة - جيم تك. صُمم بـ ❤️ للجيمرز المصريين</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
